@@ -1,0 +1,6 @@
+{
+  "name": "Cipta Simulator dengan AI",
+  "description": "Panduan interaktif hands-on untuk guru dan pensyarah membina simulator pembelajaran menggunakan Gemini Canvas tanpa coding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
